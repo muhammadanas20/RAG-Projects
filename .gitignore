@@ -1,0 +1,28 @@
+# Environment Variables (Crucial for security)
+.env
+rag-backend/.env
+wa-bot/.env
+
+# Dependencies & Environments
+node_modules/
+wa-bot/node_modules/
+.venv/
+rag-backend/.venv/
+__pycache__/
+rag-backend/__pycache__/
+
+# Local Caches & Session Data (Prevents WhatsApp session hijacking)
+.wwebjs_auth/
+wa-bot/.wwebjs_auth/
+.wwebjs_cache/
+wa-bot/.wwebjs_cache/
+
+# Application Generated Outputs & Vector Indexes
+rag-backend/indexes/
+rag-backend/output/
+
+# Ignore all content inside the knowledge base
+knowledge-base/**/*
+
+# Do not ignore the directory structure itself (keeps empty folders tracked)
+# !knowledge-base/**/

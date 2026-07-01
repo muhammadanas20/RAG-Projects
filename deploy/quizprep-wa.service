@@ -1,0 +1,16 @@
+[Unit]
+Description=QuizPrep WhatsApp Bot
+After=network.target quizprep-api.service
+Wants=quizprep-api.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/ubuntu/quizprep-bot/wa-bot
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=10
+User=ubuntu
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
